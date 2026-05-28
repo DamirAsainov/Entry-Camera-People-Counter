@@ -1,0 +1,11 @@
+# Core dependencies
+ultralytics>=8.0.0        # YOLOv8 – includes PyTorch pull
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Optional: GPU acceleration (uncomment the right line for your setup)
+# torch>=2.0.0+cu118      # CUDA 11.8
+# torch>=2.0.0+cu121      # CUDA 12.1
+# torch>=2.0.0             # CPU-only (default installed by ultralytics)
+
+# PPE bonus only – no extra install needed (uses stdlib urllib + cv2 above)
